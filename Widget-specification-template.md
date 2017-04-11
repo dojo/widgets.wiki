@@ -1,10 +1,10 @@
 # Specification
-Blurb
-[image if it helps]
- 
+This widget provides x
+
+[screenshot if helpful]
+
 ## Features
-- You can 
-- You can 
+## Features excluded from this version
 
 **Value-add of the widget (e.g. why use rather than just use VDom directly)**
 
@@ -27,5 +27,4 @@ Blurb
 ## Questions
 
 ## Acceptance criteria
-When I
-When I
+When I [perform action], then [desired outcome]
