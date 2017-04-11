@@ -18,6 +18,8 @@ Blurb
 
 **List of any icons needed**
 
+**Native element support required**
+
 **Design input required (inc responsive design)**
 
 **Any other considerations**:
